@@ -1,0 +1,10 @@
+Play Schools are divine place where the children are treated as god. It is the building block of the children academic career. Play Schools treat every child in a chummy manner. [play School in Kilpauk](http://www.thetinytoes.net/) educates the children in a unique way and provides cherish learning system. They show their love, care and comfort to each and every individual children who are pursuing over there; like their family. Children feel the comfort like they are in their house. They understand the innocence of every child according to that they will teach the children comfortably with caring. They are teaching children one and all over there how to behave, how to be panic free while facing the challenges and how to do things precisely because we all know that “Life Is An Art Without An Eraser”.
+They have been conducting the events on the special days of every year and in each event they conduct activities through which the talent and uniqueness of individual will have been comes out very well and it also develops the interest in each child. They teach them how to do things self dependently. They have also been teaching them to behave nicely to the people. They have been providing unique way of teaching, how to make the things self dependently, how to behave and how to sense the people in anattentive way.
+[                                                                                      Play SChool in Kilpauk       ](http://www.thetinytoes.net/)
+Play School In Kilpauk Have The Following Features
+•	Theyteach students in a fun filled way that brings interest in every child to do activities like crafting, painting, rhymes singing and concurrently they will learn a lot of things from that. 
+•	They provide Parents-teacher communication to express the views about their child activities. 
+•	They have well trained and well qualified teachers and teachers here love to educate the children.
+•	They focus on the all round development of child and always keep the children enthusiastically.
+•	They teach children how to do things self dependently after they accommodated to the environment.
+
